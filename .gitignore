@@ -1,0 +1,22 @@
+.env
+__pycache__
+*.pyc
+node_modules
+dist
+.vscode
+.idea
+.DS_Store
+.pytest_cache
+alembic/versions/*.py
+!alembic/versions/
+
+# K3s manifests with embedded secrets - do not commit
+k3s-manifests.yaml
+k3s-cloudflared.yaml
+k3s-monitoring.yaml
+
+# Environment files
+.env.example
+
+# Claude memory files
+memory/
