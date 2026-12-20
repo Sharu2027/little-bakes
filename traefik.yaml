@@ -1,0 +1,23 @@
+server: "*"
+listen:
+  - address: 0.0.0.0
+    port: 80
+
+routes:
+  - matcher: "APIRouter"
+    kind: rulepath
+    match: "PathPrefix(/api/)"
+
+  - matcher: "Traefik"
+    kind: rulepath
+    match: "PathPrefix(/dashboard)"
+
+services:
+  backend:
+    url: http://backend:8000
+
+  frontend:
+    url: http://localhost:5173
+
+tls:
+  default: {}
